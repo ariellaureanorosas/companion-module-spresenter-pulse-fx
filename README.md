@@ -1,11 +1,40 @@
-# companion-module-spresenter-pulse-fx
+<h1 align="center">Spresenter Pulse FX — módulo do Companion</h1>
 
-Módulo do [Bitfocus Companion](https://companion.free/) para o plugin
-[Pulse FX](https://github.com/ariellaureanorosas/spresenter-pulse-fx) do
-Spresenter.
+<p align="center">
+  <a href="https://github.com/ariellaureanorosas/companion-module-spresenter-pulse-fx/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ariellaureanorosas/companion-module-spresenter-pulse-fx/ci.yml?branch=master&style=flat-square&label=CI" /></a>
+  <a href="https://github.com/ariellaureanorosas/companion-module-spresenter-pulse-fx/releases"><img alt="Última versão" src="https://img.shields.io/github/v/release/ariellaureanorosas/companion-module-spresenter-pulse-fx?style=flat-square&label=release" /></a>
+  <a href="LICENSE"><img alt="Licença: MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-22d3ee?style=flat-square" /></a>
+  <a href="https://companion.free/"><img alt="Bitfocus Companion 4.3+" src="https://img.shields.io/badge/Companion-4.3%2B-8b5cf6?style=flat-square" /></a>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square" />
+</p>
 
-O botão momentâneo liga o Strobe/Pulse/Hit ao apertar e desliga ao soltar; o estado
-vem de `GET /api/v1/plugins/com.spresenter.pulse-fx/requests/state`.
+<p align="center">
+  <b>Strobe, Pulse e Hit do Spresenter no seu Stream Deck.</b><br />
+  <sub>Módulo do <a href="https://companion.free/">Bitfocus Companion</a> para o plugin <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx">Pulse FX</a>: segure o botão para acender, solte para apagar — com feedback de estado em tempo real.</sub>
+</p>
+
+<p align="center">
+  <a href="#destaques">Destaques</a> ·
+  <a href="#requisitos">Requisitos</a> ·
+  <a href="#o-que-o-módulo-oferece">O que oferece</a> ·
+  <a href="#desenvolvimento">Desenvolvimento</a> ·
+  <a href="#estrutura">Estrutura</a> ·
+  <a href="#contrato-usado">Contrato usado</a>
+</p>
+
+---
+
+## Destaques
+
+| Recurso | O que faz |
+| :-- | :-- |
+| **Botão momentâneo** | Liga o Strobe/Pulse/Hit ao apertar e desliga ao soltar. |
+| **Feedback de estado** | O botão reflete o efeito ativo (por dono e por modo), a trava de 3 Hz e a falta de conexão. |
+| **Presets prontos** | Segurar para acender (Strobe/Pulse/Hit), alternar, parar tudo e trava de 3 Hz. |
+| **Trava de segurança** | Liga/desliga a trava de 3 Hz do plugin direto do Companion. |
+
+O estado vem de
+`GET /api/v1/plugins/com.spresenter.pulse-fx/requests/state`.
 
 ## Requisitos
 
@@ -29,7 +58,7 @@ npm install
 npm run build      # gera dist/
 npm run test
 npm run check
-npm run verify     # check + testes + build + manifesto
+npm run verify     # check + typecheck + testes + build + manifesto
 ```
 
 O `companion/manifest.json` acompanha a versão do `package.json` e do
@@ -39,6 +68,16 @@ O `companion/manifest.json` acompanha a versão do `package.json` e do
 O CI roda em todo pull request e em cada push na `master`: formatação/lint,
 testes, build, validação do manifesto e empacotamento. Tags `vX.Y.Z` disparam o
 workflow **Release**, que publica o `.tgz` e o checksum em uma release do GitHub.
+
+### Qualidade
+
+- **59 testes** automatizados (Vitest), com **95,5% de cobertura de linhas**
+  e limites mínimos exigidos no CI.
+- Análise de segurança com CodeQL e atualizações automáticas via
+  [Dependabot](.github/dependabot.yml).
+- Histórico de versões no [CHANGELOG.md](CHANGELOG.md); como contribuir em
+  [CONTRIBUTING.md](CONTRIBUTING.md) e relato de vulnerabilidades em
+  [SECURITY.md](SECURITY.md).
 
 ### Pasta de desenvolvimento do Companion
 
@@ -79,6 +118,13 @@ O módulo só usa as quatro ações públicas do plugin:
 
 Referência completa: [docs/EXTERNAL-API.md](https://github.com/ariellaureanorosas/spresenter-pulse-fx/blob/main/docs/EXTERNAL-API.md).
 
+## Contribuição e segurança
+
+Contribuições são bem-vindas — leia o [guia de contribuição](CONTRIBUTING.md)
+e o [Código de Conduta](CODE_OF_CONDUCT.md) antes de abrir uma issue ou pull
+request. Para relatar uma vulnerabilidade, siga o [SECURITY.md](SECURITY.md);
+não abra uma issue pública.
+
 ## Licença
 
-MIT.
+MIT — veja [LICENSE](LICENSE).

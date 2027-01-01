@@ -31,8 +31,11 @@ jobs:
       - name: Check formatting and lint
         run: npm run check
 
-      - name: Test
-        run: npm test
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test with coverage
+        run: npm run test:coverage
 
       - name: Build
         run: npm run build

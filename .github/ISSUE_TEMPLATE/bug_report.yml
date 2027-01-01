@@ -1,0 +1,43 @@
+name: Relatar um bug
+description: Informe um comportamento incorreto no módulo.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a melhorar o módulo. Para vulnerabilidades de
+        segurança, **não use este formulário**; siga a política em SECURITY.md.
+  - type: input
+    id: module-version
+    attributes:
+      label: Versão do módulo
+      placeholder: "1.0.5"
+    validations:
+      required: true
+  - type: input
+    id: companion-version
+    attributes:
+      label: Versão do Bitfocus Companion
+      placeholder: "4.x"
+    validations:
+      required: true
+  - type: input
+    id: pulse-version
+    attributes:
+      label: Versão do Pulse FX e do Spresenter
+      placeholder: "Pulse FX 1.4.3 / Spresenter 0.3.50"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      description: O que você fez, o que esperava e o que aconteceu.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Trechos relevantes do log do Companion. Remova tokens antes de colar.

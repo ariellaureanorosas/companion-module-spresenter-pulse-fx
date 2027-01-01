@@ -1,26 +1,17 @@
-<h1 align="center">Spresenter Pulse FX — módulo do Companion</h1>
-
 <p align="center">
-  <a href="https://github.com/ariellaureanorosas/companion-module-spresenter-pulse-fx/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ariellaureanorosas/companion-module-spresenter-pulse-fx/ci.yml?branch=master&style=flat-square&label=CI" /></a>
-  <a href="https://github.com/ariellaureanorosas/companion-module-spresenter-pulse-fx/releases"><img alt="Última versão" src="https://img.shields.io/github/v/release/ariellaureanorosas/companion-module-spresenter-pulse-fx?style=flat-square&label=release" /></a>
-  <a href="LICENSE"><img alt="Licença: MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-22d3ee?style=flat-square" /></a>
-  <a href="https://companion.free/"><img alt="Bitfocus Companion 4.3+" src="https://img.shields.io/badge/Companion-4.3%2B-8b5cf6?style=flat-square" /></a>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square" />
+  <img src="docs/assets/readme-hero.svg" alt="companion-module-spresenter-pulse-fx" width="100%" />
 </p>
 
 <p align="center">
-  <b>Strobe, Pulse e Hit do Spresenter no seu Stream Deck.</b><br />
-  <sub>Módulo do <a href="https://companion.free/">Bitfocus Companion</a> para o plugin <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx">Pulse FX</a>: segure o botão para acender, solte para apagar — com feedback de estado em tempo real.</sub>
+  <a href="https://github.com/ariellaureanorosas/companion-module-spresenter-pulse-fx/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ariellaureanorosas/companion-module-spresenter-pulse-fx/ci.yml?branch=master&style=flat-square&label=CI" /></a> <a href="https://github.com/ariellaureanorosas/companion-module-spresenter-pulse-fx/releases"><img alt="Release" src="https://img.shields.io/github/v/release/ariellaureanorosas/companion-module-spresenter-pulse-fx?style=flat-square&label=release" /></a> <a href="LICENSE"><img alt="licen%C3%A7a" src="https://img.shields.io/badge/licen%C3%A7a-MIT-8b5cf6?style=flat-square" /></a> <img alt="Companion" src="https://img.shields.io/badge/Companion-4.3%2B-22d3ee?style=flat-square" />
 </p>
 
 <p align="center">
-  <a href="#destaques">Destaques</a> ·
-  <a href="#requisitos">Requisitos</a> ·
-  <a href="#o-que-o-módulo-oferece">O que oferece</a> ·
-  <a href="#desenvolvimento">Desenvolvimento</a> ·
-  <a href="#estrutura">Estrutura</a> ·
-  <a href="#contrato-usado">Contrato usado</a>
+  <a href="#destaques">Destaques</a> · <a href="#requisitos">Requisitos</a> · <a href="#o-que-o-módulo-oferece">O que oferece</a> · <a href="#desenvolvimento">Desenvolvimento</a> · <a href="#contrato-usado">Contrato</a>
 </p>
+
+| **59**<br><sub>testes</sub> | **95,5%**<br><sub>cobertura de linhas</sub> | **Momentâneo**<br><sub>segure e acenda</sub> | **MIT**<br><sub>licença</sub> |
+| :---: | :---: | :---: | :---: |
 
 ---
 

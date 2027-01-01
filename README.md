@@ -13,6 +13,9 @@
 | **59**<br><sub>testes</sub> | **95,5%**<br><sub>cobertura de linhas</sub> | **Momentâneo**<br><sub>segure e acenda</sub> | **MIT**<br><sub>licença</sub> |
 | :---: | :---: | :---: | :---: |
 
+> [!TIP]
+> Use os **presets prontos**: segure o botão para acender, solte para apagar — o feedback mostra o estado real.
+
 ---
 
 ## Destaques
@@ -26,6 +29,16 @@
 
 O estado vem de
 `GET /api/v1/plugins/com.spresenter.pulse-fx/requests/state`.
+
+## Como funciona
+
+```mermaid
+flowchart LR
+  A[Stream Deck] --> B[Companion]
+  B --> C[Módulo Pulse FX]
+  C --> D[API do Spresenter]
+  D --> E[Efeito ao vivo]
+```
 
 ## Requisitos
 
